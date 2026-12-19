@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>קורות חיים שעומדים בשאלה הראשונה של המגייס | סקיל CAREER-IMPACT</title>
+<meta name="description" content="סקיל שמראיין אתכם לפני שהוא כותב קורות חיים. מוצא הישגים ששכחתם, עוצר הגזמות שיתפרקו בריאיון, ומכין אתכם לשאלות של המגייס.">
+<meta property="og:title" content="קורות חיים שעומדים בשאלה הראשונה של המגייס">
+<meta property="og:description" content="סקיל עם 4 מצבים: מאפס, חיזוק קורות חיים קיימים, התאמה למודעת דרושים והכנה לריאיון.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--or:#d97757;--or-d:#b85c3c;--ye:#ffd83d;--ink:#1f1e1d;--mut:#5f5a50;--cream:#faf9f5;--line:#e6dfd2;--gr:#1fb865;--rd:#e03a3a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{font-family:"Assistant",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:18px}
+a{color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+.hero{background:var(--or);color:#fff;padding:48px 0 0;position:relative;overflow:hidden}
+.hero .wrap{position:relative;min-height:440px;padding-bottom:34px}
+.txt{max-width:520px;position:relative;z-index:2}
+.kick{font-weight:800;color:#fff3e8;font-size:18px}
+h1{font-size:clamp(40px,7.4vw,66px);line-height:1.04;font-weight:800;margin-top:10px;letter-spacing:-1px}
+h1 .c{color:var(--ink)}
+.box{display:inline-block;background:var(--ye);color:var(--ink);padding:0 16px;border-radius:14px;margin-top:8px}
+.lead{font-size:clamp(19px,3.4vw,25px);font-weight:800;margin-top:20px;max-width:540px;line-height:1.3}
+.cta{display:inline-block;margin-top:22px;background:var(--ye);color:var(--ink);font-weight:800;font-size:19px;padding:14px 24px;border-radius:14px;text-decoration:none}
+.cta:hover{filter:brightness(.96)}
+.cta.alt{background:#fff;margin-inline-start:8px}
+.guy{position:absolute;left:0;bottom:0;height:min(440px,58vw);pointer-events:none;z-index:1}
+h2{font-size:clamp(28px,5vw,40px);font-weight:800;line-height:1.15;margin:56px 0 14px}
+.sec p{margin-bottom:14px}
+.card{background:#fff;border:2px solid var(--line);border-radius:16px;padding:20px 22px;margin:14px 0}
+.card h3{font-size:20px;color:var(--or-d);margin-bottom:6px}
+.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin-top:16px}
+.modes{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));margin-top:16px}
+.mode{background:#fff;border:2px solid var(--line);border-radius:18px;padding:20px 22px}
+.mh{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+.n{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ye);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px}
+.mt{font-size:22px;font-weight:800;line-height:1.2}
+.mode .io{margin-top:6px}
+.mode .io b{color:var(--or-d)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.st{border-radius:16px;padding:16px 18px;color:#fff}
+.st.r{background:var(--rd)}.st.g{background:var(--gr)}
+.st small{display:block;font-weight:800;font-size:15px;opacity:.92}
+.st .big{font-size:clamp(30px,6vw,44px);font-weight:800;line-height:1.1}
+.st ul{list-style:none;margin-top:6px;font-weight:700;font-size:17px;line-height:1.5}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+.ba div{border-radius:12px;padding:12px 14px;font-size:17px;line-height:1.45}
+.ba .b{background:#fde9e7;border:2px solid #f4c3bd}
+.ba .a{background:#e3f6ea;border:2px solid #b5e3c6}
+.ba small{display:block;font-weight:800;font-size:13px;color:var(--mut)}
+.chk{background:#fff;border:3px solid var(--ink);border-radius:18px;padding:22px;margin:18px 0}
+.chk textarea{width:100%;min-height:86px;font-family:inherit;font-size:18px;border:2px solid var(--line);border-radius:12px;padding:12px 14px;resize:vertical;background:var(--cream)}
+.chk button{margin-top:10px;font-family:inherit;font-weight:800;font-size:18px;background:var(--ink);color:#fff;border:0;border-radius:12px;padding:12px 22px;cursor:pointer}
+.res .f{border-radius:12px;padding:12px 14px;margin-top:10px;background:var(--cream);border:2px dashed var(--line)}
+.res .f b{color:var(--or-d)}
+.note{color:var(--mut);font-size:15.5px;margin-top:10px}
+.qs{counter-reset:q;list-style:none}
+.qs li{counter-increment:q;background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 16px 14px 16px;margin:10px 0;font-weight:700;display:flex;gap:12px;align-items:flex-start}
+.qs li:before{content:counter(q);flex:none;width:34px;height:34px;border-radius:50%;background:var(--ye);display:flex;align-items:center;justify-content:center;font-weight:800}
+.qs li span{font-weight:400;display:block;color:var(--mut);font-size:16px}
+.pr{margin:14px 0}
+.pr .lab{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:15px;color:var(--mut);margin-bottom:6px}
+.cp{font-family:inherit;font-weight:800;font-size:15px;background:var(--ink);color:#fff;border:0;border-radius:10px;padding:7px 14px;cursor:pointer}
+.cp.ok{background:var(--gr)}
+pre{white-space:pre-wrap;word-wrap:break-word;background:#1f1e1d;color:#f3eee6;border-radius:12px;padding:14px 16px;font-size:15.5px;line-height:1.55}
+pre.cmd{direction:ltr;text-align:left;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14.5px}
+.lim{background:#fff3e8;border-radius:16px;padding:18px 20px;margin:18px 0}
+.lim h3{font-size:19px;margin-bottom:6px}
+footer{margin:60px 0 40px;color:var(--mut);font-size:15.5px;border-top:2px solid var(--line);padding-top:18px}
+@media (max-width:640px){.guy{opacity:.18}.stats,.ba{grid-template-columns:1fr}.cta.alt{margin-inline-start:0}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<div class="txt">
+<div class="kick">מדריך לסקיל CAREER-IMPACT</div>
+<h1>קורות חיים<br>שעומדים<br><span class="box">בשאלה הראשונה</span><br><span class="c">של המגייס</span></h1>
+<p class="lead">סקיל שמראיין אתכם לפני שהוא כותב. הוא מוצא הישגים ששכחתם, עוצר הגזמות שיתפרקו בריאיון, ומכין אתכם לשאלות.</p>
+<a class="cta" href="#install">להתקנה</a><a class="cta alt" href="#check">לבדוק שורה מקורות החיים</a>
+</div>
+<img class="guy" src="assets/guy.png" alt="גיא כהן מצביע על המדריך">
+</div>
+</header>
+
+<main class="wrap">
+
+<section class="sec" id="why">
+<h2>מה קרה כשביקשתי מ-AI לכתוב קורות חיים</h2>
+<p>בניתי 4 מועמדים בדיוניים. לכל אחד דף עובדות סודי, ומודל אחר שיחק אותו וגילה פרט רק כששאלו עליו. כל מועמד ביקש מ-AI רגיל: "תעזור לי לכתוב קורות חיים". ואז עבר את אותה שיחה עם הסקיל.</p>
+<div class="stats">
+<div class="st r"><small>AI רגיל, בלי הסקיל</small><div class="big">14 + 7</div><ul><li>14 פרטים שאף מועמד לא אמר</li><li>7 טענות חזקות ממה שקרה</li><li>9 מתוך 16 הישגים אמיתיים נכנסו</li></ul></div>
+<div class="st g"><small>עם הסקיל, הגרסה החדשה</small><div class="big">1 + 4</div><ul><li>פרט 1 שמועמד לא אמר</li><li>4 טענות חזקות מדי, כולן בתקציר. הוספתי כלל נגד זה</li><li>כל ההישגים המרכזיים נכנסו</li></ul></div>
+</div>
+<div class="card"><h3>מנהל משמרת במרכז לוגיסטי</h3>אמר "הטמעתי מערכת WMS". בקורות החיים זה יצא "הובלתי הטמעת מערכת WMS". אף אחד לא שאל מה היה החלק שלו. בפועל ה-IT הוביל, והוא היה נציג התפעול.</div>
+<div class="card"><h3>אמא שחוזרת לעבודה אחרי 5 שנים</h3>קיבלה 19 שאלות בהודעה אחת, ענתה בקצרה, וקיבלה "ניהלתי יומנים". הגיליון שבנתה למועדי בית המשפט ו-18,000 השקלים שגייסה ביריד של ועד ההורים לא עלו בכלל.</div>
+<p>ה-AI לא שאל, והשלים את החסר לבד.</p>
+</section>
+
+<section class="sec" id="modes">
+<h2>4 מצבים, לפי מה שיש לכם ביד</h2>
+<div class="modes">
+<div class="mode"><div class="mh"><div class="n">1</div><div class="mt">מאפס</div></div><div class="io"><b>נותנים:</b> 2 עד 3 תפקידים או פרויקטים, גם התנדבות ולימודים.</div><div class="io"><b>מקבלים:</b> מפת השפעה, ואחריה תקציר ונקודות לכל תפקיד.</div></div>
+<div class="mode"><div class="mh"><div class="n">2</div><div class="mt">יש לי קורות חיים</div></div><div class="io"><b>נותנים:</b> מדביקים את קורות החיים.</div><div class="io"><b>מקבלים:</b> 3 עד 5 השורות החלשות, עם השורה הקודמת, השורה החדשה ומה השתנה.</div></div>
+<div class="mode"><div class="mh"><div class="n">3</div><div class="mt">יש לי מודעת דרושים</div></div><div class="io"><b>נותנים:</b> מדביקים את המודעה.</div><div class="io"><b>מקבלים:</b> טבלה של כל דרישה: יש ראיה, חלקי או אין. ומשפט כן לכל דרישה שחסרה.</div></div>
+<div class="mode"><div class="mh"><div class="n">4</div><div class="mt">יש לי ריאיון</div></div><div class="io"><b>נותנים:</b> את קורות החיים, ואם יש, את המודעה.</div><div class="io"><b>מקבלים:</b> לכל שורה את השאלה שהמגייס ישאל, תשובה של דקה, ואת שאלת ההמשך הקשה עם התשובה האמיתית.</div></div>
+</div>
+</section>
+
+<section class="sec" id="how">
+<h2>איך זה עובד</h2>
+<div class="steps">
+<div class="card"><h3>1. ריאיון</h3>שאלה אחת בכל פעם: מה היה לפני, מה עשיתם בעצמכם, ומה השתנה. כשאתם ממעיטים ("סתם עזרתי"), הוא מבקש דוגמה.</div>
+<div class="card"><h3>2. מפה</h3>לכל סיפור: מי נעזר, מה החלק שלכם ואיך יודעים. אתם מתקנים ומחליטים מה לא ייכנס.</div>
+<div class="card"><h3>3. קורות חיים</h3>רק מה שאישרתם. מספר נכנס רק כשאתם יכולים לעמוד מאחוריו, והישג של צוות נשאר של צוות.</div>
+</div>
+</section>
+
+<section class="sec" id="check">
+<h2>בדקו שורה אחת מקורות החיים שלכם</h2>
+<div class="chk">
+<textarea id="line" placeholder="למשל: אחראית על צוות של 8 נציגים"></textarea>
+<button id="go">מה המגייס ישאל ?</button>
+<div class="res" id="res"></div>
+<p class="note">זו בדיקה פשוטה של מילים, שרצה בדפדפן שלכם. בלי AI, ושום דבר לא נשלח לשום מקום. הסקיל עצמו עושה את העבודה האמיתית: הוא שואל את השאלות האלה ומחכה לתשובה.</p>
+</div>
+</section>
+
+<section class="sec" id="example">
+<h2>לפני ואחרי</h2>
+<p>מועמדת חמישית, ראש צוות שירות לקוחות, הדביקה קורות חיים ומודעה למשרת Customer Success. גם היא בדיונית, וגם אותה שיחק מודל. אלה 3 השורות שהסקיל בחר לבדוק:</p>
+<div class="ba"><div class="b"><small>לפני</small>הובלתי את המעבר של המחלקה למערכת Zendesk</div><div class="a"><small>אחרי</small>במעבר ל-Zendesk ייצגתי את צוות השירות, כתבתי 40 תבניות תשובה והדרכתי את 8 הנציגים. הצוות עובד עם התבניות עד היום.</div></div>
+<div class="ba"><div class="b"><small>לפני</small>שיפרתי את שביעות רצון הלקוחות ב-25%</div><div class="a"><small>אחרי</small>הוסר. באותו רבעון יצאה גרסה שתיקנה תקלה שגרמה להרבה תלונות, והיא לא יודעת כמה מהעלייה בזכותה.</div></div>
+<div class="ba"><div class="b"><small>לפני</small>לא הופיע בכלל. היא אמרה: "סתם דיברתי עם כמה לקוחות עצבניים"</div><div class="a"><small>אחרי</small>ליוויתי 3 רשתות מרפאות שאיימו לעזוב בגלל תקלות חוזרות: שיחה שבועית, ריכוז התקלות לפיתוח ומעקב עד התיקון. כל 3 הרשתות חידשו חוזה.</div></div>
+<div class="card"><h3>ומההכנה לריאיון</h3><b>השאלה:</b> "איך את יודעת שהן חידשו בזכותך ?"<br><b>התשובה הכנה:</b> "אני לא יכולה לטעון שזה בזכותי לבד. מה שאני יודעת זה מה שעשיתי: השיחות, ריכוז התקלות והמעקב עד התיקון, ושהן חידשו."<br><br>היא גם ביקשה לכתוב שהיא מכירה Salesforce, כי ראתה אותה פעם בהדרכה. הסקיל סירב, וכתב לה משפט כן לריאיון: "עוד לא עבדתי עם Salesforce. עבדתי עם Zendesk, כתבתי בה 40 תבניות והדרכתי 8 נציגים."</div>
+</section>
+
+<section class="sec" id="questions">
+<h2>3 השאלות שכל שורה צריכה לעמוד בהן</h2>
+<ol class="qs">
+<li><div>כתוב "הובלתי". מה בדיוק היה החלק שלך, ומי עוד היה שם ?<span>"הייתי נציג התפעול בהטמעה" חזק יותר מ"הובלתי" שמתפרק בשאלה הראשונה.</span></div></li>
+<li><div>מה המספר הזה מודד, באיזו תקופה, ומה עוד השתנה אז ?<span>אם באותו רבעון הגיעה מערכת חדשה, המספר הוא לא רק שלכם.</span></div></li>
+<li><div>תן לי דוגמה אחת ספציפית.<span>שורה בלי דוגמה היא תיאור תפקיד, לא הישג.</span></div></li>
+</ol>
+</section>
+
+<section class="sec" id="install">
+<h2>התקנה, בחרו דרך אחת</h2>
+<div class="card"><h3>1. Claude Code, כתוסף (מומלץ)</h3>
+<div class="pr"><div class="lab">שתי פקודות בתוך Claude Code<button class="cp" data-t="p1">העתק</button></div><pre class="cmd" id="p1">/plugin marketplace add guycoful/career-impact-skill
+/plugin install career-impact@career-impact-skill</pre></div>
+אחר כך כותבים <code dir="ltr">/career-impact</code> והוא מתחיל.</div>
+<div class="card"><h3>2. Claude Code, התקנה ידנית</h3>
+<div class="pr"><div class="lab">Mac או Linux, בטרמינל<button class="cp" data-t="p2">העתק</button></div><pre class="cmd" id="p2">mkdir -p ~/.claude/skills/career-impact && curl -o ~/.claude/skills/career-impact/SKILL.md https://raw.githubusercontent.com/guycoful/career-impact-skill/main/skills/career-impact/SKILL.md</pre></div>
+<div class="pr"><div class="lab">ב-Windows, שומרים את הקובץ כאן</div><pre class="cmd">C:\Users\&lt;your-user&gt;\.claude\skills\career-impact\SKILL.md</pre></div></div>
+<div class="card"><h3>3. בלי Claude Code</h3>פותחים את <a href="https://raw.githubusercontent.com/guycoful/career-impact-skill/main/skills/career-impact/SKILL.md">קובץ הסקיל</a>, מעתיקים את כל הטקסט, מדביקים בצ'אט של Claude, ChatGPT או Gemini, וכותבים "תתחיל".</div>
+<p><a href="https://github.com/guycoful/career-impact-skill">הריפו המלא בגיטהאב</a></p>
+</section>
+
+<section class="sec" id="limits">
+<div class="lim"><h3>מה לא כתוב כאן</h3>
+<p>הבדיקה: 5 מועמדים בדיוניים, ריצה אחת לכל אחד, מודל אחד שמראיין ובודק אחד. זו לא מדידה סטטיסטית, ומשתמש אמיתי מדבר אחרת. הכלל נגד הכללות בתקציר נוסף אחרי הבדיקה, ועוד לא נבדק. ההדבקה בצ'אט רגיל לא נבדקה. והמחיר: שיחה עם הסקיל ארוכה יותר משיחה רגילה, 10 עד 17 סבבים, תלוי במצב.</p>
+<p>פרטיות: הסקיל לא מחפש עליכם ברשת, לא פותח קבצים אחרים ולא שולח כלום. מה שאתם כותבים נשמר לפי ההגדרות של הכלי שבו אתם עובדים. אפשר לענות בלי שמות, בלי שמות של לקוחות ובלי מספרים פנימיים.</p></div>
+</section>
+
+<footer>גיא כהן, AI ואוטומציה. הסקיל פתוח לשימוש ברישיון MIT.</footer>
+</main>
+
+<script>
+const R=[
+ {re:/(אחראי|אחראית|אחריות על|טיפול ב|טיפלתי ב|ניהול של|מענה ל|השתתפות ב|עבודה מול)/,t:'שורה של אחריות בלי תוצאה',q:'מה השתנה בזכותך, ולמי ?'},
+ {re:/(הובלתי|הובילה|הוביל|הטמעתי|יזמתי|סגרתי לבד|לבד|ניהלתי|בניתי|הקמתי)/,t:'פועל של הובלה',q:'מה בדיוק היה החלק שלך, ומי עוד היה שם ?'},
+ {re:/\d/,t:'מספר',q:'מה המספר מודד, באיזו תקופה, ומה עוד השתנה באותה תקופה ?'},
+ {re:/(עבודה בצוות|תקשורת|בינאישי|מוטיבציה|יחסי אנוש|ראש גדול|יכולת למידה|סדר וארגון|עבודה תחת לחץ|יכולות ניהול|אוריינטציה)/,t:'ביטוי שמתאים לכל אחד',q:'תן לי דוגמה אחת שבה זה קרה.'}
+];
+function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+document.getElementById('go').onclick=()=>{
+ const v=document.getElementById('line').value.trim(),o=document.getElementById('res');
+ if(!v){o.innerHTML='<div class="f">הדביקו שורה אחת קודם.</div>';return}
+ const hit=R.filter(r=>r.re.test(v));
+ o.innerHTML=hit.length?hit.map(r=>'<div class="f"><b>'+r.t+'.</b> המגייס ישאל: '+esc(r.q)+'</div>').join(''):'<div class="f"><b>לא מצאתי דפוס חלש מוכר.</b> ועדיין, המגייס ישאל: איך אתה יודע שזה קרה ?</div>';
+};
+document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(document.getElementById(b.dataset.t).innerText).then(()=>{b.textContent='הועתק';b.classList.add('ok');setTimeout(()=>{b.textContent='העתק';b.classList.remove('ok')},1500)})});
+</script>
+</body>
+</html>

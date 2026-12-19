@@ -1,7 +1,7 @@
 {
   "name": "career-impact",
-  "version": "1.0.0",
-  "description": "Interviews you about your roles and projects, builds an evidence-backed impact map, and only then drafts a CV summary and bullets. Does not invent numbers, titles or causality, and keeps team results as team results.",
+  "version": "2.0.0",
+  "description": "Interviews you about your roles and projects, builds an evidence-backed impact map, and only then writes. Four modes: CV from scratch, strengthen an existing CV, match against a job ad, and interview prep. Does not invent numbers, titles or causality, and keeps team results as team results.",
   "author": {
     "name": "Guy Cohen",
     "url": "https://github.com/guycoful"
@@ -9,5 +9,11 @@
   "homepage": "https://github.com/guycoful/career-impact-skill",
   "repository": "https://github.com/guycoful/career-impact-skill",
   "license": "MIT",
-  "keywords": ["cv", "resume", "career", "interview", "hebrew"]
+  "keywords": [
+    "cv",
+    "resume",
+    "career",
+    "interview",
+    "hebrew"
+  ]
 }

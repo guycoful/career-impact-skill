@@ -8,9 +8,11 @@
     {
       "name": "career-impact",
       "source": "./",
-      "description": "Evidence-first CV interview: impact map first, then a CV draft that does not invent achievements.",
-      "version": "1.0.0",
-      "author": { "name": "Guy Cohen" },
+      "description": "Evidence-first CV interview in 4 modes: from scratch, existing CV, job ad match, interview prep.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Guy Cohen"
+      },
       "license": "MIT"
     }
   ],
